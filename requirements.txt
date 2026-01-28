@@ -1,0 +1,7 @@
+streamlit
+pandas
+yfinance
+matplotlib
+seaborn
+statsmodels
+requests
